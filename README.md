@@ -1,22 +1,32 @@
-# restaurant-data-analysis
- In this project, I analyze a global restaurant dataset to uncover key insights about food service quality, customer satisfaction, and business performance.  Using data wrangling, exploratory data analysis (EDA), and visualization techniques, along with machine learning algorithms, I identify trends that can help restaurant owners and managers improve customer experiences and drive higher ratings.  This project demonstrates practical applications of data science in the food service industry and provides actionable recommendations based on real-world data.
-My Featured Blog Post
+# Restaurant data analysis
 
-What Restaurant Data From Around the World Tells Us About Food Service and Customer Ratings
+An exploratory analysis of a global restaurant dataset: what drives customer
+ratings, how they vary across countries, and what that suggests for restaurant
+owners. An early project from 2025.
 
-In this blog post, I analyze a global restaurant dataset to uncover insights about food service quality, customer satisfaction, and business performance.
-Using techniques mentoned above, from data wrangling, exploratory data analysis (EDA), and visualization, Machine Learning Algorithm, I highlight key trends that restaurant owners and managers can learn from to improve customer experiences and drive better ratings.
+## Contents
 
-Key areas covered include:
+```
+Full.ipynb                              cleaning, analysis and a classification model
+EDA-VISUL.ipynb                         exploratory analysis and charts
+Geospatial_mapping_and_Analysis.ipynb   ratings mapped by location
+```
 
-    📊 Analysis of customer rating patterns
+## What it covers
 
-    🌎 Geographical comparisons across different countries
+- Patterns in customer ratings
+- Comparisons across countries and cities
+- Service, price range and online-delivery features against ratings
+- A classification model for rating category
 
-    🍽️ Insights into service speed, food quality, and overall satisfaction
+## Write-up
 
-    💡 Data-driven recommendations for restaurant improvements
+A summary of the findings is published on Medium:
+[What restaurant data from around the world tells us about food service and customer ratings](https://medium.com/@abdouliebalisa904/what-restaurant-data-from-around-the-world-tells-us-about-food-service-and-customer-ratings-4eead0ce8a22)
 
-This project combines my passion for data science, business intelligence, and storytelling through data.
-Read the full article here →
-https://medium.com/@abdouliebalisa904/what-restaurant-data-from-around-the-world-tells-us-about-food-service-and-customer-ratings-4eead0ce8a22
+## Running it
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn folium
+jupyter notebook Full.ipynb
+```
